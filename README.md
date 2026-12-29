@@ -5,6 +5,8 @@
 
 Aplicación web de **1 solo archivo (`index.html`, cero dependencias externas y cero rastreo)** para dirigir los primeros 5 minutos de clase con **práctica de recuperación** (Roediger & Karpicke, 2006; Yang et al., 2021) y **marcador cooperativo de curso** (*Didáctica con Viveza Criolla*, Cap. VIII y pág. 30).
 
+**Probar en vivo (GitHub Pages):** https://andialuis.github.io/peaje-de-entrada-aula/
+
 ![Vista de aula de Peaje de Entrada al Aula](docs/preview.png)
 
 ## Novedades técnicas (v2.0)
