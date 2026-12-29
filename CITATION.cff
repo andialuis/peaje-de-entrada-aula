@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Si utilizas Peaje de Entrada al Aula en tus clases, capacitaciones o investigación, cítalo con los metadatos siguientes."
+type: software
+title: "Peaje de Entrada al Aula (100 % Offline)"
+authors:
+  - family-names: "Andia Valverde"
+    given-names: "Luis Alfredo"
+    orcid: "https://orcid.org/0009-0000-7426-666X"
+version: "2.0.0"
+date-released: "2026-12-29"
+url: "https://github.com/andialuis/peaje-de-entrada-aula"
+repository-code: "https://github.com/andialuis/peaje-de-entrada-aula"
+license: MIT
+keywords:
+  - "practica-de-recuperacion"
+  - "didactica"
+  - "offline-first"
+  - "educacion"

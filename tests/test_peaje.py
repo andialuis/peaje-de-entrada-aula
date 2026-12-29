@@ -36,6 +36,20 @@ class TestPeajeApp(unittest.TestCase):
         except FileNotFoundError:
             self.skipTest("Node.js no disponible")
 
+    def test_ejemplo_secuencia_json_valid(self):
+        import json
+        sample_path = os.path.join(ROOT, "plantillas", "ejemplo-secuencia.json")
+        with open(sample_path, encoding="utf-8") as f:
+            data = json.load(f)
+        self.assertTrue(isinstance(data.get("title"), str) and data["title"].strip())
+        self.assertTrue(1 <= data.get("minutes", 0) <= 20)
+        self.assertTrue(5 <= data.get("goal", 0) <= 150)
+        items = data.get("items")
+        self.assertTrue(isinstance(items, list) and 1 <= len(items) <= 5)
+        for it in items:
+            self.assertTrue(isinstance(it.get("q"), str) and it["q"].strip())
+            self.assertTrue(isinstance(it.get("k"), str) and it["k"].strip())
+
 
 if __name__ == "__main__":
     unittest.main()
