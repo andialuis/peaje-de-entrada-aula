@@ -1,0 +1,20 @@
+{
+  "title": "Ejemplo: Ciclo del agua y bienes comunes",
+  "minutes": 5,
+  "goal": 28,
+  "leveling": "Si más de un tercio marca 'Aún no está', dibuja 1 diagrama rápido en pizarra de evaporación → condensación → precipitación antes de avanzar.",
+  "items": [
+    {
+      "q": "Sin mirar apuntes, explica con tus palabras qué diferencia hay entre evaporación y condensación.",
+      "k": "Evaporación: paso de líquido a vapor por calor. Condensación: paso de vapor a gotas líquidas al enfriarse."
+    },
+    {
+      "q": "Da un ejemplo real de tu barrio o ciudad donde se vea afectada una fuente de agua compartida.",
+      "k": "Ejemplos válidos: drenajes tapados, desperdicio en riego diurno, contaminación de arroyos o lagunas urbanas."
+    },
+    {
+      "q": "Si fueras director de un colegio, ¿qué regla práctica propondrías esta semana para ahorrar agua sin gastar dinero?",
+      "k": "Se valora una acción concreta, observable y medible (ej. brigada de cierre de grifos al recreo)."
+    }
+  ]
+}
